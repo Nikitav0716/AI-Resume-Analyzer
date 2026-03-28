@@ -1,0 +1,7 @@
+python
+java
+sql
+machine learning
+data analysis
+react
+aws
